@@ -108,3 +108,21 @@ Open: notebooks/smart_grid_forecasting.ipynb
 
 ---
 
+📌 Future Work
+
+Integrate real-time IoT sensor data from smart meters
+
+Deploy forecasting model as an API for grid operators
+
+Implement deep learning models (LSTM / Transformers)
+
+Optimize battery scheduling using Reinforcement Learning
+
+Create a web dashboard for grid monitoring
+
+👩‍💻 Author
+
+Husna Fathima
+B.Tech ECE (VLSI Design & Technology), NIT WARANGAL
+Research Interest: Smart Grids, Energy AI, Cyber-Physical Systems
+
